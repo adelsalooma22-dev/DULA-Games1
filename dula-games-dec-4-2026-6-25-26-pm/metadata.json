@@ -1,0 +1,6 @@
+{
+  "name": "DULA Games",
+  "description": "Authentic Egyptian Baladi coffee shop multiplayer tabletop games platform featuring Dominoes, Tawla, Basra, Tic-Tac-Toe, and Connect Four.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
